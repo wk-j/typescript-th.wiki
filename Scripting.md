@@ -10,7 +10,7 @@ console.log("Hello, world!")
 ### รันผ่าน ts-node
 
 ```
-$ npm npm install -g ts-node
+$ npm install -g ts-node
 $ ts-node script.ts
 Hello, world!
 ```
