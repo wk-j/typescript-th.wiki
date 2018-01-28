@@ -1,6 +1,6 @@
 ## จำลอง Named parameters ด้วย Object deconstructuring
 
-```typescript
+```javascript
 function getStuffNotBad(id: number, force: boolean, verbose: boolean) {
     // do stuff
 }
