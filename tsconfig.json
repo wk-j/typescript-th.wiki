@@ -2,6 +2,7 @@
     "compilerOptions": {
         "moduleResolution": "node",
         "noImplicitAny": true,
+        "strictNullChecks": true,
         "strict": true
     }
 }
