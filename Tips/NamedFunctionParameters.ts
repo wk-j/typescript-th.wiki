@@ -1,9 +1,10 @@
 
-const getStuffNotBad = (id: number, force: boolean, verbose: boolean) => {
+function getStuffNotBad(id: number, force: boolean, verbose: boolean) {
     // do stuff
 }
 
-const getStuffAwesome = ({ id, name, force, verbose }: { id: number, name?: string, force: boolean, verbose: boolean }) => {
+function getStuffAwesome({ id, name, force, verbose }:
+    { id: number, name?: string, force: boolean, verbose: boolean }) {
     // do stuff
 }
 
